@@ -9,7 +9,7 @@ With Email
     .addBcc "blind@example.com"
     .setHeader "X-MLC-Test", "Just Testing"
     .addText "This is a test message from VBS with an attachment"
-    .addFile "test_email.vbs"
+    .addFile WScript.ScriptFullName
     .send
 End With
 Set Email = Nothing
